@@ -1,8 +1,8 @@
 ---
 title: ProbSevere Project
 date: 2026-12-21 12:00:00 -500
-categories: [Projects]
-tags: [Latest Post]
+categories: [projects]
+tags: [latest post]
 ---
 
 # From Weather Data to a Live Risk Console: Building a ProbSevere Emergency-Risk Pipeline with LM Studio Bionic
