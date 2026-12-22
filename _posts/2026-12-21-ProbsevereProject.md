@@ -1,3 +1,10 @@
+---
+title: ProbSevere Project
+date: 2026-12-21 12:00:00 -500
+categories: [Projects]
+tags: [Latest Post]
+---
+
 # From Weather Data to a Live Risk Console: Building a ProbSevere Emergency-Risk Pipeline with LM Studio Bionic
 
 **What I built:** A complete, self-hosting severe-weather risk system that turns NOAA's ProbSevere 2-minute storm forecasts into dollar-valued economic risk maps for every census tract in the country — updated in near real-time, queryable through a REST API, and displayed on an interactive web console.
